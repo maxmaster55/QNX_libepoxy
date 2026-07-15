@@ -1,0 +1,5 @@
+build-qnx/
+stage/
+*.rej
+*.orig
+*.stamp
